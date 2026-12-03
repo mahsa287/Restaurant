@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="رستوران مزه؛ ترکیبی از طعم‌های ایرانی و بین‌المللی، با منویی متنوع و تازه.">
+  <meta name="theme-color" content="#171914">
+  <title>مزه | تجربه‌ای خوش‌طعم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Restaurant.css">
+  <script src="Restaurant.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="مزه، صفحه اصلی">مزه<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="mainNav" aria-label="منوی اصلی">
+      <a href="#home">خانه</a><a href="#menu">منو</a><a href="#about">داستان ما</a><a href="#order">سفارش</a>
+    </nav>
+    <a class="header-cta" href="#menu">منوی خوشمزه <span>↙</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> تازه، خوش‌طعم، دوست‌داشتنی</span>
+        <h1>هر لقمه،<br><em>یک حالِ خوب!</em></h1>
+        <p>از عطر غذای ایرانی تا وسوسه‌ی یک پیتزای داغ؛ اینجا برای هر سلیقه‌ای یک مزه‌ی تازه داریم.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#menu">دیدن منو <span>←</span></a><a class="text-link" href="#about">داستان مزه را بخوانید</a></div>
+        <div class="hero-note"><span class="note-icon">✦</span><div><strong>با عشق آماده می‌شود</strong><small>انتخاب‌های خوشمزه برای لحظه‌های خوب</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-orbit"></div><img src="Burger.png" alt="برگر تازه و مخصوص رستوران مزه" fetchpriority="high">
+        <div class="floating-tag"><span>✳</span><div><strong>طعمِ به‌یادماندنی</strong><small>از اولین گاز تا آخرین لقمه</small></div></div>
+        <span class="hero-stamp">MAZA<br>RESTAURANT</span>
+      </div>
+      <a class="scroll-hint" href="#menu">برای کشف مزه‌ها اسکرول کنید <span>↓</span></a>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><span class="eyebrow">A LITTLE TASTE OF HAPPINESS</span><h2>منوی <em>مزه</em></h2><p>از بین انتخاب‌های تازه‌مون، چیزی رو پیدا کن که امروز دلت می‌خواد.</p></div>
+        <div class="menu-tools"><label class="search-box"><span>⌕</span><input id="menuSearch" type="search" placeholder="دنبال چی می‌گردی؟" aria-label="جست‌وجو در منو"></label></div>
+      </div>
+      <div class="filter-list" role="group" aria-label="فیلتر دسته‌بندی غذاها">
+        <button class="filter-chip active" data-filter="all" aria-pressed="true">همه‌ی مزه‌ها</button>
+        <button class="filter-chip" data-filter="fast" aria-pressed="false">🍔 فست‌فود</button>
+        <button class="filter-chip" data-filter="iranian" aria-pressed="false">🍚 غذای ایرانی</button>
+        <button class="filter-chip" data-filter="sea" aria-pressed="false">🐟 دریایی</button>
+        <button class="filter-chip" data-filter="starter" aria-pressed="false">🥗 پیش‌غذا</button>
+        <button class="filter-chip" data-filter="dessert" aria-pressed="false">🍰 دسر و نوشیدنی</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="food-card" data-category="fast" data-name="پیتزا مخصوص" data-price="320000"><div class="food-image"><img src="Special Pizza.png" alt="پیتزا مخصوص" loading="lazy"><span class="food-badge">پیشنهاد مزه</span></div><div class="food-content"><div class="food-title"><h3>پیتزا مخصوص</h3><span class="food-price">۳۲۰٬۰۰۰ <small>تومان</small></span></div><p>گوشت، قارچ، فلفل دلمه‌ای و پنیر کش‌دار</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="fast" data-name="پیتزا مرغ" data-price="300000"><div class="food-image"><img src="Chicken Pizza.png" alt="پیتزا مرغ" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>پیتزا مرغ</h3><span class="food-price">۳۰۰٬۰۰۰ <small>تومان</small></span></div><p>مرغ، قارچ، پنیر و سس مخصوص مزه</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="fast" data-name="پیتزا گوشت" data-price="340000"><div class="food-image"><img src="Meat Pizza.png" alt="پیتزا گوشت" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>پیتزا گوشت</h3><span class="food-price">۳۴۰٬۰۰۰ <small>تومان</small></span></div><p>گوشت چرخ‌کرده، پنیر و سبزیجات تازه</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="fast" data-name="ساندویچ مرغ" data-price="220000"><div class="food-image"><img src="Chicken Sandwich.png" alt="ساندویچ مرغ" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>ساندویچ مرغ</h3><span class="food-price">۲۲۰٬۰۰۰ <small>تومان</small></span></div><p>مرغ گریل، قارچ و پنیر در نان تازه</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="fast" data-name="رست بیف" data-price="280000"><div class="food-image"><img src="Roast Beef.png" alt="رست بیف" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>رست بیف</h3><span class="food-price">۲۸۰٬۰۰۰ <small>تومان</small></span></div><p>گوشت گوساله، قارچ و پنیر</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="fast" data-name="مرغ سوخاری" data-price="260000"><div class="food-image"><img src="Fried Chicken.png" alt="مرغ سوخاری" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>مرغ سوخاری</h3><span class="food-price">۲۶۰٬۰۰۰ <small>تومان</small></span></div><p>سه تکه مرغ سوخاری با سس مخصوص</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="fast" data-name="قارچ و سیب زمینی سوخاری" data-price="210000"><div class="food-image"><img src="Mushrooms and Potatoes.png" alt="قارچ و سیب‌زمینی سوخاری" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>قارچ و سیب‌زمینی</h3><span class="food-price">۲۱۰٬۰۰۰ <small>تومان</small></span></div><p>قارچ و سیب‌زمینی سوخاری با سس</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="iranian" data-name="چلو کباب" data-price="320000"><div class="food-image"><img src="Chelo Kebab.png" alt="چلو کباب" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>چلو کباب</h3><span class="food-price">۳۲۰٬۰۰۰ <small>تومان</small></span></div><p>کباب کوبیده، برنج ایرانی و گوجه کبابی</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="iranian" data-name="جوجه زعفرانی" data-price="315000"><div class="food-image"><img src="Saffron Chicken.jfif" alt="جوجه زعفرانی" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>جوجه زعفرانی</h3><span class="food-price">۳۱۵٬۰۰۰ <small>تومان</small></span></div><p>جوجه گریل، برنج و گوجه کبابی</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="iranian" data-name="قورمه سبزی" data-price="275000"><div class="food-image"><img src="Ghormeh Sabzi.jfif" alt="قورمه سبزی" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>قورمه‌سبزی</h3><span class="food-price">۲۷۵٬۰۰۰ <small>تومان</small></span></div><p>سبزی تازه، گوشت و لوبیا قرمز</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="iranian" data-name="زرشک پلو" data-price="290000"><div class="food-image"><img src="Barberry Rice.png" alt="زرشک پلو" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>زرشک‌پلو</h3><span class="food-price">۲۹۰٬۰۰۰ <small>تومان</small></span></div><p>مرغ زعفرانی و برنج ایرانی</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="sea" data-name="ماهی گریل" data-price="420000"><div class="food-image"><img src="Grilled Fish.png" alt="ماهی گریل" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>ماهی گریل</h3><span class="food-price">۴۲۰٬۰۰۰ <small>تومان</small></span></div><p>فیله ماهی، لیمو و سبزیجات</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="sea" data-name="میگو سوخاری" data-price="450000"><div class="food-image"><img src="Fried Shrimp.png" alt="میگو سوخاری" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>میگو سوخاری</h3><span class="food-price">۴۵۰٬۰۰۰ <small>تومان</small></span></div><p>میگوی سوخاری با سس مخصوص</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="starter" data-name="سالاد سزار" data-price="195000"><div class="food-image"><img src="Caesar Salad.png" alt="سالاد سزار" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>سالاد سزار</h3><span class="food-price">۱۹۵٬۰۰۰ <small>تومان</small></span></div><p>کاهو، مرغ گریل و پنیر پارمزان</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="starter" data-name="سیب زمینی مخصوص" data-price="165000"><div class="food-image"><img src="Special Potatoes.png" alt="سیب‌زمینی مخصوص" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>سیب‌زمینی مخصوص</h3><span class="food-price">۱۶۵٬۰۰۰ <small>تومان</small></span></div><p>سیب‌زمینی، پنیر و سس مخصوص</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="dessert" data-name="چیزکیک توت فرنگی" data-price="185000"><div class="food-image"><img src="Strawberry Cheesecake.png" alt="چیزکیک توت‌فرنگی" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>چیزکیک توت‌فرنگی</h3><span class="food-price">۱۸۵٬۰۰۰ <small>تومان</small></span></div><p>چیزکیک خامه‌ای با توت‌فرنگی</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+        <article class="food-card" data-category="dessert" data-name="اسموتی" data-price="195000"><div class="food-image"><img src="Smoothie.png" alt="اسموتی میوه‌ای" loading="lazy"></div><div class="food-content"><div class="food-title"><h3>اسموتی میوه‌ای</h3><span class="food-price">۱۹۵٬۰۰۰ <small>تومان</small></span></div><p>نوشیدنی میوه‌ای تازه و خنک</p><button class="add-button" type="button" data-add>افزودن به سبد <span>＋</span></button></div></article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>چیزی با این مشخصات پیدا نکردیم؛ عبارت دیگه‌ای رو امتحان کن.</p>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="about-art"><img src="Special Potatoes.png" alt="پیش‌غذای مخصوص مزه" loading="lazy"><span class="about-seal">GOOD<br>FOOD<br>GOOD MOOD</span></div>
+      <div class="about-copy"><span class="eyebrow">OUR STORY</span><h2>غذا فقط غذا نیست؛<br><em>یک حس خوبه.</em></h2><p>در مزه، دور یک میز جمع می‌شیم تا لحظه‌های معمولی رو خوشمزه‌تر کنیم. از انتخاب مواد اولیه تا آماده‌کردن هر سفارش، هدفمون ساختن تجربه‌ای ساده، صمیمی و به‌یادماندنیه.</p><div class="about-points"><span>✦ مواد اولیه تازه</span><span>✦ تنوع برای هر سلیقه</span><span>✦ آماده‌سازی با عشق</span></div><a class="text-link" href="#menu">انتخاب غذای موردعلاقه‌ات ←</a></div>
+    </section>
+
+    <section class="order-section section-pad" id="order">
+      <div class="order-intro"><span class="eyebrow">LET'S MAKE IT DELICIOUS</span><h2>مزه‌ی بعدی،<br><em>انتخاب توئه!</em></h2><p>غذاهات رو به سبد اضافه کن و بعد اطلاعات تحویل رو وارد کن.</p><div class="order-decoration">✳</div></div>
+      <div class="cart-panel" id="cartPanel">
+        <div class="cart-heading"><div><span class="eyebrow">YOUR SELECTION</span><h3>سبد سفارش <span class="cart-count" id="cartCount">۰</span></h3></div><button class="clear-cart" id="clearCart" type="button">پاک کردن سبد</button></div>
+        <div class="cart-items" id="cartItems"><div class="cart-empty"><span>🛍️</span><strong>سبدت هنوز خالیه!</strong><small>از منو چندتا مزه‌ی خوشمزه انتخاب کن.</small></div></div>
+        <div class="cart-total"><span>جمع سفارش</span><strong id="cartTotal">۰ تومان</strong></div>
+        <form id="orderForm" class="order-form">
+          <div class="form-row"><label>نام و نام خانوادگی<input name="customerName" type="text" autocomplete="name" placeholder="مثلاً مهسا احمدی" required minlength="3" maxlength="70"></label><label>شماره موبایل<input name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="۰۹۱۲۱۲۳۴۵۶۷" required></label></div>
+          <label>آدرس تحویل<textarea name="address" rows="3" placeholder="آدرس کامل برای تحویل سفارش" required minlength="10" maxlength="400"></textarea></label>
+          <label>توضیحات سفارش <span class="optional">(اختیاری)</span><textarea name="notes" rows="2" placeholder="مثلاً بدون خیارشور..." maxlength="300"></textarea></label>
+          <button class="button button-primary submit-order" type="submit">ثبت درخواست سفارش <span>←</span></button>
+          <p class="form-disclaimer">این نسخه نمایشی است؛ سفارش فقط در همین مرورگر ثبت نمایشی می‌شود و هنوز به رستوران ارسال یا پرداخت آنلاین انجام نمی‌شود.</p>
+          <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home">مزه<span>.</span></a><p>غذای خوب، حال خوب؛ همین‌قدر ساده.</p><a href="#home" class="back-top">بازگشت به بالا ↑</a><small>© ۲۰۲۶ مزه — طراحی‌شده با عشق</small></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
